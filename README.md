@@ -2,7 +2,7 @@
 
 # Jagan Kumar Patra
 
-### Backend Engineer · Mobile Developer · Product Builder
+### Backend Engineer · Product Builder
 
 **I build the systems behind useful products — from APIs and event-driven workflows to mobile experiences.**
 
