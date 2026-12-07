@@ -43,7 +43,7 @@ Explore atomic seat holds, split-pay coordination, realtime availability, paymen
 
 `TypeScript` · `Next.js` · `MongoDB` · `Redis` · `Socket.IO`
 
-[Architecture & repositories →](https://github.com/jagankumarpatra/TicketPlus)
+[Open live app →](https://ticketplus-serverless-ops-fh7d.vercel.app/) · [Architecture & repositories →](https://github.com/jagankumarpatra/TicketPlus)
 
 <sub>Active development. Payment/refund verification and parts of the customer experience remain in progress.</sub>
 
