@@ -58,7 +58,7 @@ Pair devices with a room code, negotiate a connection and transfer files through
 
 `Next.js` · `TypeScript` · `WebRTC` · `WebSocket`
 
-[Explore the project →](https://github.com/jagankumarpatra/BeamDrop) · [Open app →](https://jagankumarpatra.github.io/BeamDrop/)
+**[Open live BeamDrop app →](https://jagankumarpatra.github.io/BeamDrop/)** · [Explore the project →](https://github.com/jagankumarpatra/BeamDrop)
 
 <sub>Prototype: network reachability and large-file support have known limits.</sub>
 
